@@ -1,6 +1,56 @@
 {
-  "arches": {"name":"Arches","summary":"Make yourself comfortable during your stay.","steps":["Adjust the ceiling vents to direct more or less airflow into your apartment.","Use the ceiling fan for additional air circulation, or open a window when the outdoor temperature is comfortable.","If you are still too warm or too cool, text Rob. He can adjust the temperature from upstairs."],"notice_title":"Temperature is controlled upstairs","notice":"There is no thermostat control inside Arches. Your host can adjust the system for you."},
-  "bryce-canyon": {"name":"Bryce Canyon","summary":"Use the white heat-pump remote to set your preferred temperature.","steps":["Point the white remote at the white heat pump above the sliding glass door.","Press the orange power button to turn the unit on.","Select AUTO mode on the remote.","Use the round control disk to raise or lower the desired temperature. The display shows the target and current room temperatures.","For a darker room at night, press LED on the remote to turn off the display."],"notice_title":"Important: leave the heat pump in AUTO mode","notice":"AUTO lets the system respond as the room temperature changes. Please keep it in AUTO and adjust the desired temperature using the round control disk.","video":"https://youtu.be/xWjRJ-PJcWY"},
-  "canyonlands": {"name":"Canyonlands","summary":"Use the white heat-pump remote to set your preferred temperature.","steps":["Point the white remote at the white heat pump above the sliding glass door.","Press the orange power button to turn the unit on.","Select AUTO mode on the remote.","Use the round control disk to raise or lower the desired temperature. The display shows the target and current room temperatures.","For a darker room at night, press LED on the remote to turn off the display."],"notice_title":"Important: leave the heat pump in AUTO mode","notice":"AUTO lets the system respond as the room temperature changes. Please keep it in AUTO and adjust the desired temperature using the round control disk.","video":"https://youtu.be/xWjRJ-PJcWY"},
-  "zion": {"name":"Zion","summary":"Use the in-apartment thermostat to set your preferred temperature.","steps":["Tap the right side of the thermostat.","Keep your finger on the thermostat and slide up or down until the desired temperature appears.","Give the system a little time to reach the new temperature. If you need help, text Rob."],"notice_title":"Adjust the thermostat gently","notice":"Use the touch control on the right side. Slide up to increase or down to decrease the set temperature."}
+  "arches": {
+    "name": "Arches",
+    "summary": "Make yourself comfortable during your stay.",
+    "steps": [
+      "Adjust the ceiling vents to direct more or less airflow into your apartment.",
+      "Use the ceiling fan for additional air circulation, or open a window when the outdoor temperature is comfortable.",
+      "If you are still too warm or too cool, text Rob. He can adjust the temperature from upstairs."
+    ],
+    "notice_title": "Temperature is controlled upstairs",
+    "notice": "There is no thermostat control inside Arches. Your host can adjust the system for you.",
+    "parking": "Park in the driveway on the right side of the house, in the spot shown in your check-in instructions."
+  },
+  "bryce-canyon": {
+    "name": "Bryce Canyon",
+    "summary": "Use the white heat-pump remote to set your preferred temperature.",
+    "steps": [
+      "Point the white remote at the white heat pump above the sliding glass door.",
+      "Press the orange power button to turn the unit on.",
+      "Select AUTO mode on the remote.",
+      "Use the round control disk to raise or lower the desired temperature. The display shows the target and current room temperatures.",
+      "For a darker room at night, press LED on the remote to turn off the display."
+    ],
+    "notice_title": "Important: leave the heat pump in AUTO mode",
+    "notice": "AUTO lets the system respond as the room temperature changes. Please keep it in AUTO and adjust the desired temperature using the round control disk.",
+    "video": "https://youtu.be/xWjRJ-PJcWY",
+    "parking": "Park in your designated spot as directed in your check-in instructions."
+  },
+  "canyonlands": {
+    "name": "Canyonlands",
+    "summary": "Use the white heat-pump remote to set your preferred temperature.",
+    "steps": [
+      "Point the white remote at the white heat pump above the sliding glass door.",
+      "Press the orange power button to turn the unit on.",
+      "Select AUTO mode on the remote.",
+      "Use the round control disk to raise or lower the desired temperature. The display shows the target and current room temperatures.",
+      "For a darker room at night, press LED on the remote to turn off the display."
+    ],
+    "notice_title": "Important: leave the heat pump in AUTO mode",
+    "notice": "AUTO lets the system respond as the room temperature changes. Please keep it in AUTO and adjust the desired temperature using the round control disk.",
+    "video": "https://youtu.be/xWjRJ-PJcWY",
+    "parking": "Park in your designated spot as directed in your check-in instructions."
+  },
+  "zion": {
+    "name": "Zion",
+    "summary": "Use the in-apartment thermostat to set your preferred temperature.",
+    "steps": [
+      "Tap the right side of the thermostat.",
+      "Keep your finger on the thermostat and slide up or down until the desired temperature appears.",
+      "Give the system a little time to reach the new temperature. If you need help, text Rob."
+    ],
+    "notice_title": "Adjust the thermostat gently",
+    "notice": "Use the touch control on the right side. Slide up to increase or down to decrease the set temperature.",
+    "parking": "Park on the right side of the house, on the left side of the driveway by the Zion National Park sign. Park a maximum of two vehicles, one behind the other. Keep the blue door clear."
+  }
 }

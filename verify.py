@@ -33,5 +33,11 @@ for slug, item in units.items():
     assert ('AUTO mode' in html) == (slug in {'bryce-canyon','canyonlands'}), slug
     assert all(entry['url'].startswith('https://') and entry['url'] in parsed.links for entry in recommendations), slug
     assert all(credential not in html.lower() for credential in ['smartfarmhouse','wi-fi password','door code']), slug
+    assert 'pets-parking' in parsed.ids and '#pets-parking' in parsed.links, slug
+    assert 'One pet is welcome per apartment.' in html, slug
+    assert 'Airbnb pet fee is $50 per pet.' in html, slug
+    assert 'Dogs must be leashed in the backyard' in html, slug
+    assert 'No street parking without permission' in html, slug
+    assert item['parking'] in html, slug
     assert 'viewport' in html
-    print(f'{slug}: {parsed.cards} cards, temperature instructions, navigation and assets verified')
+    print(f'{slug}: {parsed.cards} cards, temperature, pet and parking instructions, navigation and assets verified')
