@@ -353,3 +353,29 @@ footer a {
     }
 }
 
+
+.park-cards {
+    grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));
+}
+
+.park-card h4 {
+    margin:.65rem 0 .25rem;
+    font-size:.95rem;
+}
+
+.park-card ul {
+    margin:.15rem 0 .5rem;
+    padding-left:1.25rem;
+    color:#405b51;
+}
+
+.park-card p {
+    flex:0;
+}
+
+.park-links {
+    display:flex;
+    flex-wrap:wrap;
+    gap:.45rem 1rem;
+    margin-top:auto;
+}

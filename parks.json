@@ -1,0 +1,54 @@
+{
+  "arches": {
+    "name": "Arches National Park",
+    "drive": "About 4 hours",
+    "destination": "Arches National Park Visitor Center, Moab, Utah",
+    "description": "More than 2,000 natural sandstone arches, red-rock fins and towering formations make this one of Utah's most recognizable landscapes.",
+    "highlights": [
+      "Delicate Arch (a strenuous 3-mile round trip, with easier distant viewpoints)",
+      "The Windows and Double Arch",
+      "Balanced Rock and Landscape Arch"
+    ],
+    "advice": "Start early or go later in the day to avoid heat and crowds. Bring plenty of water and sun protection. Check the current entry reservation rules and trail closures before you go. Fiery Furnace hikes require advance planning and a reservation or permit.",
+    "url": "https://www.nps.gov/arch/planyourvisit/index.htm"
+  },
+  "bryce-canyon": {
+    "name": "Bryce Canyon National Park",
+    "drive": "About 4–4½ hours",
+    "destination": "Bryce Canyon National Park Visitor Center, Utah",
+    "description": "Thousands of orange, pink and cream-colored hoodoos rise from a high mountain plateau, creating an incredible natural amphitheater.",
+    "highlights": [
+      "Sunrise Point and Sunset Point (connected by a short paved rim walk)",
+      "Inspiration Point and Bryce Point",
+      "Queen's Garden/Navajo Loop for a closer look at the hoodoos"
+    ],
+    "advice": "The park sits above 8,000 feet, so take it easy, dress in layers and bring water. Snow and ice can affect trails and roads in colder months. Check current trail conditions and seasonal shuttle information. Sunrise and dark night skies are particularly beautiful here.",
+    "url": "https://www.nps.gov/brca/planyourvisit/index.htm"
+  },
+  "canyonlands": {
+    "name": "Canyonlands National Park",
+    "drive": "About 4–4½ hours",
+    "destination": "Island in the Sky Visitor Center, Canyonlands National Park, Utah",
+    "description": "Vast canyons, flat-topped mesas and sculpted rock layers overlook the Colorado and Green Rivers. Island in the Sky is a great place for a first visit.",
+    "highlights": [
+      "Mesa Arch (a short 0.6-mile loop)",
+      "Grand View Point and Green River Overlook",
+      "Paved scenic drive with sweeping canyon viewpoints"
+    ],
+    "advice": "Head to the Island in the Sky district using UT-313. Other districts require separate, longer drives. Arrive with fuel, water and offline maps, stay well back from cliff edges and check permits and road conditions before any backcountry driving. Consider combining this area with an overnight visit to Arches near Moab.",
+    "url": "https://www.nps.gov/cany/planyourvisit/islandinthesky.htm"
+  },
+  "zion": {
+    "name": "Zion National Park",
+    "drive": "About 4–4½ hours",
+    "destination": "Zion Canyon Visitor Center, Springdale, Utah",
+    "description": "Huge sandstone cliffs frame the Virgin River and a lush canyon floor, with unforgettable views from the trails and canyon shuttle.",
+    "highlights": [
+      "Riverside Walk and the entrance to the Narrows",
+      "Emerald Pools and Zion Canyon scenic viewpoints",
+      "Canyon Overlook Trail, or Angels Landing for experienced hikers with a permit"
+    ],
+    "advice": "Check the seasonal shuttle schedule and arrive early for parking in or near Springdale. When the shuttle operates, private vehicles cannot use Zion Canyon Scenic Drive. Angels Landing requires a permit. Before entering the Narrows, check river conditions and flash-flood risk with the park, and use sturdy closed-toe shoes and a walking stick. Skip the river hike when conditions are unsafe.",
+    "url": "https://www.nps.gov/zion/planyourvisit/index.htm"
+  }
+}

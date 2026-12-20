@@ -6,10 +6,12 @@ root = Path(__file__).resolve().parent
 site = root / 'docs'
 units = json.loads((root / 'units.json').read_text())
 recommendations = json.loads((root / 'recommendations.json').read_text())
+parks = json.loads((root / 'parks.json').read_text())
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.ids, self.links, self.cards, self.icons, self.references = set(), [], 0, [], []
+        self.park_ids = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if 'id' in attrs:
@@ -18,6 +20,8 @@ class Page(HTMLParser):
             self.links.append(attrs['href'])
         if tag == 'article' and attrs.get('class') == 'card':
             self.cards += 1
+        if tag == 'article' and attrs.get('class') == 'card park-card':
+            self.park_ids.append(attrs['id'])
         if tag == 'link':
             self.references.append(attrs['href'])
             if attrs.get('rel') == 'icon': self.icons.append(attrs['href'])
@@ -27,6 +31,11 @@ for slug, item in units.items():
     html = path.read_text()
     parsed = Page(); parsed.feed(html)
     assert parsed.cards == len(recommendations), slug
+    assert 'national-parks' in parsed.ids and '#national-parks' in parsed.links, slug
+    assert parsed.park_ids[0] == f'park-{slug}', slug
+    assert set(parsed.park_ids) == {f'park-{key}' for key in parks} and len(parsed.park_ids) == 4, slug
+    assert all(park['url'] in parsed.links for park in parks.values()), slug
+    assert sum(link.startswith('https://www.google.com/maps/dir/') for link in parsed.links) == 4, slug
     assert all(link[1:] in parsed.ids for link in parsed.links if link.startswith('#')), slug
     assert all((path.parent / ref).is_file() for ref in parsed.references), slug
     assert parsed.icons, slug
@@ -40,4 +49,4 @@ for slug, item in units.items():
     assert 'No street parking without permission' in html, slug
     assert item['parking'] in html, slug
     assert 'viewport' in html
-    print(f'{slug}: {parsed.cards} cards, temperature, pet and parking instructions, navigation and assets verified')
+    print(f'{slug}: {parsed.cards} local cards and {len(parsed.park_ids)} national park cards, temperature, pet and parking instructions, navigation and assets verified')
