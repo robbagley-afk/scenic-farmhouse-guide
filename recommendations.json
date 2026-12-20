@@ -21,13 +21,6 @@
     "url": "https://www.downtowndaybreak.com/explore/entertainment"
   },
   {
-    "category": "Nearby",
-    "name": "AMC West Jordan 12",
-    "area": "West Jordan",
-    "description": "If you prefer AMC, this theater at 1600 West Fox Park Drive is another option for a movie night. Check current films and showtimes before going.",
-    "url": "https://www.amctheatres.com/movie-theatres/salt-lake-city/amc-west-jordan-12"
-  },
-  {
     "category": "Dining",
     "name": "Taste of Red Iguana",
     "area": "Downtown Daybreak, South Jordan",
@@ -215,5 +208,33 @@
     "area": "Big Cottonwood Canyon",
     "description": "Explore skiing and snowboarding terrain or visit the Nordic Center in winter. Check lift status, tickets and parking requirements.",
     "url": "https://www.solitudemountain.com/plan-your-trip/pre-arrival-guide"
+  },
+  {
+    "category": "Worship",
+    "name": "The Church of Jesus Christ of Latter-day Saints",
+    "area": "Local meetinghouse at 12173 S 4000 W, Riverton",
+    "description": "Visitors are welcome at Sunday sacrament meetings and classes. Use the official meetinghouse locator to find nearby congregations and their current service times.",
+    "url": "https://www.churchofjesuschrist.org/comeuntochrist/requests/church/find-a-church"
+  },
+  {
+    "category": "Worship",
+    "name": "Saint Andrew Catholic Church",
+    "area": "11835 S 3600 W, Riverton",
+    "description": "This welcoming local parish offers Mass in English and Spanish. Check the parish website for the current Mass schedule and holiday services.",
+    "url": "https://www.standrewut.com/"
+  },
+  {
+    "category": "Worship",
+    "name": "South Mountain Community Church",
+    "area": "11938 S 4000 W, Riverton (South Jordan campus)",
+    "description": "A non-denominational Christian church with Sunday worship and children’s programs. Check its website for service times and special events.",
+    "url": "https://www.smccutah.org/southjordan"
+  },
+  {
+    "category": "Worship",
+    "name": "Utah Islamic Center",
+    "area": "984 W 9000 S, West Jordan",
+    "description": "A community mosque with daily prayers and Friday Jumu’ah. Please consult the center’s current prayer schedule and visitor entry instructions before arriving.",
+    "url": "https://utislamiccenter.org/"
   }
 ]

@@ -8,7 +8,7 @@ root = Path(__file__).resolve().parent
 site = root / 'docs'
 units = json.loads((root / 'units.json').read_text())
 recommendations = json.loads((root / 'recommendations.json').read_text())
-groups = [('Nearby', 'nearby', 'Close to the apartment'), ('Dining', 'dining', 'Restaurants and treats'), ('Salt Lake City', 'salt-lake-city', 'Downtown and beyond'), ('Outdoors', 'outdoors', 'Trails and parks'), ('Skiing', 'skiing', 'Mountain resorts')]
+groups = [('Nearby', 'nearby', 'Close to the apartment'), ('Dining', 'dining', 'Restaurants and treats'), ('Salt Lake City', 'salt-lake-city', 'Downtown and beyond'), ('Outdoors', 'outdoors', 'Trails and parks'), ('Skiing', 'skiing', 'Mountain resorts'), ('Worship', 'worship', 'Nearby faith communities')]
 
 def esc(value):
     return escape(str(value), quote=True)
