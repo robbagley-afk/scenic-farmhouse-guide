@@ -1,0 +1,52 @@
+"""Build the four publicly shareable Scenic Farmhouse guest guide pages."""
+from pathlib import Path
+from html import escape
+import json
+from PIL import Image, ImageDraw
+
+root = Path(__file__).resolve().parent
+site = root / 'docs'
+units = json.loads((root / 'units.json').read_text())
+recommendations = json.loads((root / 'recommendations.json').read_text())
+groups = [('Nearby', 'nearby', 'Close to the apartment'), ('Dining', 'dining', 'Restaurants and treats'), ('Salt Lake City', 'salt-lake-city', 'Downtown and beyond'), ('Outdoors', 'outdoors', 'Trails and parks'), ('Skiing', 'skiing', 'Mountain resorts')]
+
+def esc(value):
+    return escape(str(value), quote=True)
+
+def shell(title, subtitle, description, prefix, body, nav=''):
+    return f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(description)}"><title>{esc(title)} | Scenic Farmhouse</title><link rel="icon" href="{prefix}favicon.ico" sizes="any"><link rel="stylesheet" href="{prefix}assets/guide.css"></head>
+<body><header><div class="container hero"><div class="brand">Scenic Farmhouse · Riverton, Utah</div><h1>{esc(title)}</h1><p>{esc(subtitle)}</p></div></header>{nav}<main class="container main">{body}</main><footer><div class="container"><p>Scenic Farmhouse guest guide</p><nav aria-label="Apartment guides">{''.join(f'<a href="{prefix}{slug}/">{esc(item["name"])}</a>' for slug,item in units.items())}</nav><p>Confirm current operating hours, tickets, road conditions and seasonal closures with each destination before visiting.</p></div></footer></body></html>'''
+
+def cards_for(category):
+    cards = []
+    for item in recommendations:
+        if item['category'] != category:
+            continue
+        cards.append(f'''<article class="card"><div class="area">{esc(item.get('area', 'Utah'))}</div><h3>{esc(item['name'])}</h3><p>{esc(item['description'])}</p><a href="{esc(item['url'])}" target="_blank" rel="noopener noreferrer">Visit website</a></article>''')
+    return ''.join(cards)
+
+def nav_bar():
+    links = [('thermostat','Temperature')] + [(slug,category) for category,slug,_ in groups]
+    return '<nav class="nav" aria-label="Guide sections"><div class="container">' + ''.join(f'<a href="#{slug}">{esc(name)}</a>' for slug,name in links) + '</div></nav>'
+
+def unit_page(unit):
+    steps = ''.join(f'<li>{esc(step)}</li>' for step in unit['steps'])
+    video = f'<a class="btn secondary" href="{esc(unit["video"])}" target="_blank" rel="noopener noreferrer">Watch the remote tutorial</a>' if 'video' in unit else ''
+    thermostat = f'''<section id="thermostat" class="section controls"><div class="controls-content"><h2>Temperature and comfort</h2><p>{esc(unit['summary'])}</p><div class="notice"><strong>{esc(unit['notice_title'])}</strong>{esc(unit['notice'])}</div><ol class="steps">{steps}</ol><div class="help"><a class="btn" href="sms:+18018718371">Text your host</a>{video}</div></div></section>'''
+    sections = ''.join(f'<section id="{slug}" class="section"><div class="section-heading"><h2>{esc(category)}</h2><span>{esc(subtitle)}</span></div><div class="cards">{cards_for(category)}</div></section>' for category,slug,subtitle in groups)
+    return shell(f'{unit["name"]} apartment guide','Welcome! Find help with your apartment and explore some of our favorite places around Riverton and the Salt Lake Valley.',f'Guest instructions and local recommendations for the {unit["name"]} apartment.','../',thermostat + sections,nav_bar())
+
+for slug, unit in units.items():
+    directory = site / slug
+    directory.mkdir(parents=True, exist_ok=True)
+    (directory / 'index.html').write_text(unit_page(unit), encoding='utf-8')
+
+home = '<div class="section-heading"><h2>Choose your apartment</h2></div><div class="unit-list">' + ''.join(f'<a class="unit-link" href="{slug}/">{esc(unit["name"])} apartment guide</a>' for slug,unit in units.items()) + '</div>'
+(site / 'index.html').write_text(shell('Your apartment guide','Choose your apartment for temperature instructions and nearby places to explore.','Scenic Farmhouse guest information for four Riverton apartments.','./',home), encoding='utf-8')
+(site / '.nojekyll').touch()
+img = Image.new('RGBA',(64,64),'#164c42'); draw = ImageDraw.Draw(img)
+draw.polygon([(7,44),(24,15),(37,35),(45,22),(57,44)],fill='#f4e4cf')
+draw.polygon([(21,20),(24,15),(29,25),(25,23)],fill='white')
+img.save(site/'favicon.ico',sizes=[(16,16),(32,32),(48,48),(64,64)])
+print(f'Built {len(units)} apartment pages and {len(recommendations)} attraction recommendations.')

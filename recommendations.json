@@ -1,0 +1,219 @@
+[
+  {
+    "category": "Nearby",
+    "name": "Mountain View Village",
+    "area": "Riverton",
+    "description": "A convenient open-air hub for shopping, groceries, restaurants and entertainment. Enjoy an afternoon stroll, lunch or an easy dinner and movie outing.",
+    "url": "https://www.mountainviewvillage.com/directory"
+  },
+  {
+    "category": "Nearby",
+    "name": "Cinemark Riverton and XD",
+    "area": "Mountain View Village, Riverton",
+    "description": "Catch a film with reclining seats and concessions or enjoy the arcade. A great year-round option at 13257 S Teal Ridge Way.",
+    "url": "https://www.cinemark.com/theatres/ut-riverton/cinemark-riverton-and-xd"
+  },
+  {
+    "category": "Nearby",
+    "name": "Downtown Daybreak",
+    "area": "South Jordan",
+    "description": "Explore America First Square with restaurants, a playground, the new Megaplex cinema, bowling and arcade, and the Salt Lake Bees ballpark. Look for summer games and outdoor events or winter lights and ice skating on the current event schedule.",
+    "url": "https://www.downtowndaybreak.com/explore/entertainment"
+  },
+  {
+    "category": "Nearby",
+    "name": "AMC West Jordan 12",
+    "area": "West Jordan",
+    "description": "If you prefer AMC, this theater at 1600 West Fox Park Drive is another option for a movie night. Check current films and showtimes before going.",
+    "url": "https://www.amctheatres.com/movie-theatres/salt-lake-city/amc-west-jordan-12"
+  },
+  {
+    "category": "Dining",
+    "name": "Taste of Red Iguana",
+    "area": "Downtown Daybreak, South Jordan",
+    "description": "A Utah favorite for flavorful mole, tacos, fajitas and family dinners, right outside the ballpark. Reservations are recommended for busy evenings.",
+    "url": "https://www.rediguana.com/locations/taste-of-red-iguana/"
+  },
+  {
+    "category": "Dining",
+    "name": "Porch Restaurant",
+    "area": "SoDa Row, South Jordan",
+    "description": "Modern Southern-inspired comfort food in a relaxed setting, a good choice for brunch or a leisurely dinner. Check its current opening days and menu.",
+    "url": "https://www.porchutah.com/"
+  },
+  {
+    "category": "Dining",
+    "name": "Benihana Riverton",
+    "area": "Mountain View Village, Riverton",
+    "description": "Enjoy a special dinner with Japanese teppanyaki prepared at the table or explore the sushi menu. The restaurant is near Cinemark, making it convenient to pair with a movie.",
+    "url": "https://www.benihana.com/locations/riverton/"
+  },
+  {
+    "category": "Dining",
+    "name": "Salt & Straw",
+    "area": "Mountain View Village, Riverton",
+    "description": "A newer local scoop shop featuring creative and seasonal ice cream flavors. Stop by for dessert after shopping or dinner.",
+    "url": "https://saltandstraw.com/pages/locations"
+  },
+  {
+    "category": "Outdoors",
+    "name": "Oquirrh Lake Shoreline Trails",
+    "area": "Daybreak, South Jordan",
+    "description": "Enjoy a peaceful daylight walk or bike ride on public shoreline paths and around the parks and bridges, following posted signs. Lake access and boating amenities are reserved for qualifying Daybreak residents and their invited guests; swimming is prohibited.",
+    "url": "https://www.daybreakutah.com/whats-happening/daybreak-amenities/oquirrh-lake/"
+  },
+  {
+    "category": "Outdoors",
+    "name": "Jordan River Parkway",
+    "area": "Riverton",
+    "description": "Take an easy walk or bike ride along the river, starting at Dr. O. Roi Hardy Park. Enjoy daylight outings and check conditions after snow or storms.",
+    "url": "https://jordanrivercommission.gov/location/dr-o-roi-hardy-park/"
+  },
+  {
+    "category": "Outdoors",
+    "name": "Corner Canyon Trails",
+    "area": "Draper foothills",
+    "description": "Explore the foothills on marked hiking and mountain-bike trails, selecting a route and difficulty from the official city maps. Spring through fall is generally a good time to visit when trails are dry; observe temporary closures.",
+    "url": "https://www.draperutah.gov/living-in-draper-city/parks-and-trails"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "Temple Square",
+    "area": "Downtown Salt Lake City",
+    "description": "Explore landscaped grounds, historic sites, the Tabernacle and free exhibits at the new Visitors' Center. Check individual building access during renovation toward the 2027 Salt Lake Temple celebration, and look for seasonal Christmas lights and events.",
+    "url": "https://www.templesquare.org/eng/visit"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "City Creek Center",
+    "area": "Downtown, near Temple Square",
+    "description": "Explore shops, dining and water features at this downtown shopping destination. Pair it with Temple Square for a half-day visit, checking hours especially on Sundays.",
+    "url": "https://shopcitycreekcenter.com/"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "Utah State Capitol",
+    "area": "350 N State Street",
+    "description": "Discover Utah history and the beautiful Capitol architecture on a guided or self-guided visit. Guided tours generally run weekdays except state holidays; check current tour information.",
+    "url": "https://utahstatecapitol.utah.gov/tours/"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "Clark Planetarium",
+    "area": "The Gateway, downtown",
+    "description": "Explore free interactive astronomy and science exhibits, and consider a ticketed dome or IMAX show. An excellent family outing on a hot, snowy or rainy day.",
+    "url": "https://www.saltlakecounty.gov/clark-planetarium/plan-your-visit/"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "Natural History Museum of Utah",
+    "area": "University of Utah foothills",
+    "description": "See Utah dinosaur fossils, learn about ancient environments and explore hands-on exhibits. Allow a few hours and check museum admission and hours.",
+    "url": "https://nhmu.utah.edu/visit/hours-directions"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "This Is The Place Heritage Park",
+    "area": "2601 E Sunnyside Avenue",
+    "description": "Explore Utah's pioneer history through the monument grounds, a historic village and Native American cultural programming. Visit year-round, with restored buildings, trains and seasonal hands-on experiences; check which paid activities are operating before visiting.",
+    "url": "https://www.thisistheplace.org/general-info/hours-admissions/"
+  },
+  {
+    "category": "Skiing",
+    "name": "Cottonwood Canyon Road Conditions",
+    "area": "Big and Little Cottonwood Canyons",
+    "description": "Check current canyon road status, weather-related closures, traction requirements and transit options before driving to any of the four resorts. Allow additional travel time on storm days and check resort parking separately.",
+    "url": "https://cottonwoodcanyons.udot.utah.gov/"
+  },
+  {
+    "category": "Dining",
+    "name": "Cubby's",
+    "area": "11501 S 4000 W, South Jordan",
+    "description": "A host favorite for an easy lunch or dinner near Daybreak, with burgers, tri-tip sandwiches and fresh salads. Takeout is also available.",
+    "url": "https://www.cubbys.co/locations/ut/south-jordan/"
+  },
+  {
+    "category": "Dining",
+    "name": "Penny Ann's Café",
+    "area": "280 E 12300 S, Draper",
+    "description": "Try the famous hotcakes and diner-style breakfasts at this local favorite. A great choice for breakfast or brunch.",
+    "url": "https://pennyannscafe.com/draper-penny-anns-cafe/"
+  },
+  {
+    "category": "Dining",
+    "name": "Mumbai House",
+    "area": "2731 E Parleys Way, Salt Lake City",
+    "description": "Formerly known as Bombay House, this is a host favorite for Indian food. Try the Chicken Makhani (butter chicken) with your choice of bread.",
+    "url": "https://mumbaihousecuisine.com/salt-lake-city"
+  },
+  {
+    "category": "Nearby",
+    "name": "Loveland Living Planet Aquarium",
+    "area": "12033 Lone Peak Parkway, Draper",
+    "description": "See penguins, ocean creatures and animals from South American and Asian habitats. Allow a few hours and book tickets or special encounters in advance.",
+    "url": "https://livingplanetaquarium.org/plan-your-visit/"
+  },
+  {
+    "category": "Nearby",
+    "name": "TRAX Red Line",
+    "area": "Daybreak Parkway and South Jordan",
+    "description": "Ride light rail from Daybreak to downtown Salt Lake City and the University of Utah area. Check the UTA schedule and fares for a convenient alternative to driving downtown.",
+    "url": "https://www.rideuta.com/Rider-Tools/Schedules-and-Maps/703-Red-Line?page=Bus-BusHome-Route703"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "Church History Museum",
+    "area": "75 N West Temple Street",
+    "description": "Explore free exhibitions of art, historical artifacts and the faith and history of Latter-day Saints. Allow one to two hours and check holiday hours before visiting.",
+    "url": "https://www.churchofjesuschrist.org/learn/history/sites/church-history-museum/what-to-expect?lang=eng"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "Conference Center",
+    "area": "60 N Temple, Temple Square",
+    "description": "This large auditorium hosts general conference and selected performances. The building is undergoing renovation and regular visitor tours are temporarily closed, so check the official site for reopening and special event access.",
+    "url": "https://www.templesquare.org/eng/buildings/conference-center"
+  },
+  {
+    "category": "Salt Lake City",
+    "name": "FamilySearch Library",
+    "area": "35 N West Temple Street",
+    "description": "Explore your family tree with extensive historical records and help from family-history specialists. Admission is free, and the library’s site lists current hours and construction notices.",
+    "url": "https://www.familysearch.org/en/library/visit"
+  },
+  {
+    "category": "Outdoors",
+    "name": "Silver Lake",
+    "area": "Near Brighton, Big Cottonwood Canyon",
+    "description": "Enjoy an alpine lake and an accessible shoreline boardwalk from May through October, weather permitting. Winter access is managed by the Nordic Center for cross-country skiing; no swimming or pets in the watershed.",
+    "url": "https://www.brighton.utah.gov/242/Silver-Lake"
+  },
+  {
+    "category": "Skiing",
+    "name": "Snowbird",
+    "area": "Little Cottonwood Canyon",
+    "description": "Enjoy skiing and snowboarding in winter or a scenic tram visit in warmer months when operating. Check lift status and parking before heading up.",
+    "url": "https://www.snowbird.com/the-mountain/visitors-guide/new-to-the-bird/"
+  },
+  {
+    "category": "Skiing",
+    "name": "Alta Ski Area",
+    "area": "Little Cottonwood Canyon",
+    "description": "A mountain destination with a long tradition of powder skiing, open to skiers only. Check the resort’s conditions, lift passes and parking requirements.",
+    "url": "https://www.alta.com/about"
+  },
+  {
+    "category": "Skiing",
+    "name": "Brighton Resort",
+    "area": "Big Cottonwood Canyon",
+    "description": "A favorite for skiing, snowboarding and seasonal night riding. Check current lift hours, trail availability and parking before departure.",
+    "url": "https://www.brightonresort.com/winter-operations"
+  },
+  {
+    "category": "Skiing",
+    "name": "Solitude Mountain Resort",
+    "area": "Big Cottonwood Canyon",
+    "description": "Explore skiing and snowboarding terrain or visit the Nordic Center in winter. Check lift status, tickets and parking requirements.",
+    "url": "https://www.solitudemountain.com/plan-your-trip/pre-arrival-guide"
+  }
+]

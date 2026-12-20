@@ -1,0 +1,37 @@
+from pathlib import Path
+from html.parser import HTMLParser
+import json
+
+root = Path(__file__).resolve().parent
+site = root / 'docs'
+units = json.loads((root / 'units.json').read_text())
+recommendations = json.loads((root / 'recommendations.json').read_text())
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids, self.links, self.cards, self.icons, self.references = set(), [], 0, [], []
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if 'id' in attrs:
+            self.ids.add(attrs['id'])
+        if tag == 'a':
+            self.links.append(attrs['href'])
+        if tag == 'article' and attrs.get('class') == 'card':
+            self.cards += 1
+        if tag == 'link':
+            self.references.append(attrs['href'])
+            if attrs.get('rel') == 'icon': self.icons.append(attrs['href'])
+
+for slug, item in units.items():
+    path = site / slug / 'index.html'
+    html = path.read_text()
+    parsed = Page(); parsed.feed(html)
+    assert parsed.cards == len(recommendations), slug
+    assert all(link[1:] in parsed.ids for link in parsed.links if link.startswith('#')), slug
+    assert all((path.parent / ref).is_file() for ref in parsed.references), slug
+    assert parsed.icons, slug
+    assert ('AUTO mode' in html) == (slug in {'bryce-canyon','canyonlands'}), slug
+    assert all(entry['url'].startswith('https://') and entry['url'] in parsed.links for entry in recommendations), slug
+    assert all(credential not in html.lower() for credential in ['smartfarmhouse','wi-fi password','door code']), slug
+    assert 'viewport' in html
+    print(f'{slug}: {parsed.cards} cards, temperature instructions, navigation and assets verified')
