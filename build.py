@@ -27,15 +27,16 @@ def cards_for(category):
     return ''.join(cards)
 
 def nav_bar():
-    links = [('thermostat','Temperature')] + [(slug,category) for category,slug,_ in groups]
+    links = [('stay-help','Stay help'), ('thermostat','Temperature')] + [(slug,category) for category,slug,_ in groups]
     return '<nav class="nav" aria-label="Guide sections"><div class="container">' + ''.join(f'<a href="#{slug}">{esc(name)}</a>' for slug,name in links) + '</div></nav>'
 
 def unit_page(unit):
     steps = ''.join(f'<li>{esc(step)}</li>' for step in unit['steps'])
     video = f'<a class="btn secondary" href="{esc(unit["video"])}" target="_blank" rel="noopener noreferrer">Watch the remote tutorial</a>' if 'video' in unit else ''
     thermostat = f'''<section id="thermostat" class="section controls"><div class="controls-content"><h2>Temperature and comfort</h2><p>{esc(unit['summary'])}</p><div class="notice"><strong>{esc(unit['notice_title'])}</strong>{esc(unit['notice'])}</div><ol class="steps">{steps}</ol><div class="help"><a class="btn" href="sms:+18018718371">Text your host</a>{video}</div></div></section>'''
+    support = """<section id="stay-help" class="section controls"><div class="controls-content"><h2>Need help during your stay?</h2><p>Text Rob at <strong>(801) 871-8371</strong> with your apartment name and what you need.</p><div class="notice"><strong>Urgent matter?</strong>If you need immediate help and Rob has not responded, call him repeatedly or knock on the front door. For police, fire or medical emergencies, call 911.</div><div class="help"><a class="btn" href="sms:+18018718371">Text Rob</a><a class="btn secondary" href="tel:+18018718371">Call Rob</a></div></div></section>"""
     sections = ''.join(f'<section id="{slug}" class="section"><div class="section-heading"><h2>{esc(category)}</h2><span>{esc(subtitle)}</span></div><div class="cards">{cards_for(category)}</div></section>' for category,slug,subtitle in groups)
-    return shell(f'{unit["name"]} apartment guide','Welcome! Find help with your apartment and explore some of our favorite places around Riverton and the Salt Lake Valley.',f'Guest instructions and local recommendations for the {unit["name"]} apartment.','../',thermostat + sections,nav_bar())
+    return shell(f'{unit["name"]} apartment guide','Welcome! Find help with your apartment and explore some of our favorite places around Riverton and the Salt Lake Valley.',f'Guest instructions and local recommendations for the {unit["name"]} apartment.','../',support + thermostat + sections,nav_bar())
 
 for slug, unit in units.items():
     directory = site / slug
