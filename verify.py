@@ -44,6 +44,8 @@ for slug, item in units.items():
     assert all(credential not in html.lower() for credential in ['smartfarmhouse','wi-fi password','door code']), slug
     assert 'wifi' in parsed.ids and '#wifi' in parsed.links, slug
     assert 'Scenic Farmhouse Guest' in html and 'private arrival instructions' in html, slug
+    assert ('A space heater is available if needed.' in html) == (slug == 'arches'), slug
+    assert 'Save Rob’s contact and text him about booking direct next time.' in html, slug
     assert 'farmhouse' in parsed.ids and '#farmhouse' in parsed.links, slug
     assert 'Our hens in the shared backyard lay eggs nearly year-round.' in html, slug
     assert 'When eggs are available, you are welcome to collect fresh eggs from the chicken coop' in html, slug
