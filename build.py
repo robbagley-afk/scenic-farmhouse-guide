@@ -29,7 +29,7 @@ def cards_for(category):
     return ''.join(cards)
 
 def nav_bar():
-    links = [('stay-help','Stay help'), ('farmhouse','Fresh farm eggs'), ('pets-parking','Pets and parking'), ('thermostat','Temperature'), ('national-parks','National parks')] + [(slug,category) for category,slug,_ in groups]
+    links = [('stay-help','Stay help'), ('wifi','Guest Wi-Fi'), ('farmhouse','Fresh farm eggs'), ('pets-parking','Pets and parking'), ('thermostat','Temperature'), ('national-parks','National parks')] + [(slug,category) for category,slug,_ in groups]
     return '<nav class="nav" aria-label="Guide sections"><div class="container">' + ''.join(f'<a href="#{slug}">{esc(name)}</a>' for slug,name in links) + '</div></nav>'
 
 def national_parks(namesake):
@@ -60,10 +60,11 @@ def unit_page(slug, unit):
     video = f'<a class="btn secondary" href="{esc(unit["video"])}" target="_blank" rel="noopener noreferrer">Watch the remote tutorial</a>' if 'video' in unit else ''
     thermostat = f'''<section id="thermostat" class="section controls"><div class="controls-content"><h2>Temperature and comfort</h2><p>{esc(unit['summary'])}</p><div class="notice"><strong>{esc(unit['notice_title'])}</strong>{esc(unit['notice'])}</div><ol class="steps">{steps}</ol><div class="help"><a class="btn" href="sms:+18018718371">Text your host</a>{video}</div></div></section>'''
     support = """<section id="stay-help" class="section controls"><div class="controls-content"><h2>Need help during your stay?</h2><p>Text Rob at <strong>(801) 871-8371</strong> with your apartment name and what you need.</p><div class="notice"><strong>Urgent matter?</strong>If you need immediate help and Rob has not responded, call him repeatedly or knock on the front door. For police, fire or medical emergencies, call 911.</div><div class="help"><a class="btn" href="sms:+18018718371">Text Rob</a><a class="btn secondary" href="tel:+18018718371">Call Rob</a></div></div></section>"""
+    wifi = """<section id="wifi" class="section controls"><div class="controls-content"><h2>Guest Wi-Fi</h2><p>Connect to <strong>Scenic Farmhouse Guest</strong>. Find the password on the welcome sign in your apartment or in your private arrival instructions. If you need help connecting, text Rob.</p></div></section>"""
     farmhouse = """<section id="farmhouse" class="section controls"><div class="controls-content"><h2>Fresh farm eggs</h2><p>Enjoy a little farmhouse living during your stay! Our hens in the shared backyard lay eggs nearly year-round. When eggs are available, you are welcome to collect fresh eggs from the chicken coop's egg boxes or ask us if we have any available during your stay.</p></div></section>"""
     pets_parking = f'''<section id="pets-parking" class="section controls"><div class="controls-content"><h2>Pets and parking</h2><h3>Pets</h3><p>One pet is welcome per apartment. The Airbnb pet fee is $50 per pet. If you booked through another platform, please confirm the applicable pet fee with Rob.</p><p>Dogs must be leashed in the backyard because we sometimes have chickens out.</p><h3>Parking</h3><p>{esc(unit['parking'])}</p><div class="notice"><strong>No street parking without permission</strong>Please text Rob for permission before parking on the street.</div></div></section>'''
     sections = ''.join(f'<section id="{slug}" class="section"><div class="section-heading"><h2>{esc(category)}</h2><span>{esc(subtitle)}</span></div><div class="cards">{cards_for(category)}</div></section>' for category,slug,subtitle in groups)
-    return shell(f'{unit["name"]} apartment guide','Welcome! Find help with your apartment and explore some of our favorite places around Riverton and the Salt Lake Valley.',f'Guest instructions and local recommendations for the {unit["name"]} apartment.','../',support + farmhouse + pets_parking + thermostat + national_parks(slug) + sections,nav_bar())
+    return shell(f'{unit["name"]} apartment guide','Welcome! Find help with your apartment and explore some of our favorite places around Riverton and the Salt Lake Valley.',f'Guest instructions and local recommendations for the {unit["name"]} apartment.','../',support + wifi + farmhouse + pets_parking + thermostat + national_parks(slug) + sections,nav_bar())
 
 for slug, unit in units.items():
     directory = site / slug
